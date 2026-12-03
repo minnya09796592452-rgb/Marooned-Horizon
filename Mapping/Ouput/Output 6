@@ -1,0 +1,128 @@
+================ Assembly-CSharp-firstpass.dll ================
+--- LAYER_04_SKY (Sky/Clouds/Sun/Moon/Atmos) (79 hits) ---
+   <_StartWhenDone>d__275
+   <_StartWhenDone>d__280
+   <_StartWhenDone>d__282
+   <_StartWhenDone>d__287
+   <onCompleteOnStart>k__BackingField
+   <onStart>k__BackingField
+   <pelvisTargetRight>k__BackingField
+   ApplyBendConstraints
+   AutoDetect
+   AutoDetectParams
+   AutoDetectReferences
+   ChildConstraint
+   ConstraintPosition
+   ConstraintPositionOffset
+   ConstraintRotation
+   ConstraintRotationOffset
+   CrossFadeStart
+   FramesUntilMaintenance
+   GetAxisToDirection
+   GetAxisVectorToDirection
+   GetBendConstraint
+   IKConstraintBend
+   OnEditorStart
+   OnInteractionStart
+   OnStartBaking
+   OnStartClip
+   OnStartInteraction
+   QuitToDesktop
+   ReportAutoDisable
+   ResetToDefault
+   ResetToDefaults
+   RigidbodyConstraints
+   SetToDefaults
+   SolveChildConstraints
+   SolveConstraintSystems
+   SolveLinearConstraint
+   StartCoroutine
+   StartCoroutine_Auto
+   SwingStart
+   TERRAIN
+   TERRAIN_DETAILS
+   TERRAIN_OBJECTS
+   TerrainOffset
+   TrimStart
+   UpdateConstraint
+--- LAYER_03_WIND (Wind/Turbulence/Foliage) (0 hits) ---
+--- LAYER_02_WATER (Ocean/Wave/Buoyancy/Ceto) (18 hits) ---
+   LeanAudioWaveStyle
+   WATER
+   createAudioFromWave
+   createAudioWave
+   generatedWaveDistances
+   generatedWaveDistancesCount
+   setWaveNoise
+   setWaveNoiseInfluence
+   setWaveNoiseScale
+   setWaveSawtooth
+   setWaveSine
+   setWaveSquare
+   setWaveStyle
+   waveLength
+   waveNoiseInfluence
+   waveNoiseScale
+   waveScale
+   waveStyle
+--- LAYER_01_EARTH (Terrain/Island/Sand/Decal) (10 hits) ---
+   DecalPrefab
+   EasyDecal
+   HEIGHTMAPS_FOLDER
+   HEIGHTMAPS_FOLDER_NAME
+   TERRAIN
+   TERRAIN_DETAILS
+   TERRAIN_OBJECTS
+   TerrainOffset
+   ch.sycoforge.Decal
+   sand
+
+================ ch.sycoforge.Decal.dll ================
+--- LAYER_04_SKY (Sky/Clouds/Sun/Moon/Atmos) (15 hits) ---
+   AddTerrain
+   Start
+   StartCoroutine
+   StartFade
+   TerrainCollider
+   TerrainData
+   add_OnFadeOutStarted
+   angleConstraint
+   autoDestroy
+   get_AngleConstraint
+   get_terrainData
+   remove_OnFadeOutStarted
+   set_AngleConstraint
+   startIndex
+   terrain
+--- LAYER_03_WIND (Wind/Turbulence/Foliage) (0 hits) ---
+--- LAYER_02_WATER (Ocean/Wave/Buoyancy/Ceto) (1 hits) ---
+   GetDistanceToPoint
+--- LAYER_01_EARTH (Terrain/Island/Sand/Decal) (27 hits) ---
+   AddTerrain
+   CombinedDecalsGroup
+   CombinedDecalsRoot
+   DecalAnimation
+   DecalBase
+   DecalReceiver
+   DecalRenderer
+   DecalTextureAtlas
+   EasyDecal
+   LastDecal
+   MaxDecals
+   TerrainCollider
+   TerrainData
+   UpdateDecal
+   ch.sycoforge.Decal
+   ch.sycoforge.Decal.Projectors
+   ch.sycoforge.Decal.Projectors.Geometry
+   ch.sycoforge.Decal.dll
+   decal
+   decalPrefab
+   decalRenderer
+   get_DecalMaterial
+   get_heightmapResolution
+   get_heightmapScale
+   get_terrainData
+   set_DecalMaterial
+   terrain
+~/.../Documents/Full World $
