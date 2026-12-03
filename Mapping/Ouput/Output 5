@@ -1,0 +1,276 @@
+=== READ-ONLY FULL GAME FOLDER INVENTORY (NAME + BYTES) ===
+
+[DIR] ./ (7 files)
+         653,824 bytes | Stranded_Deep.exe
+              84 bytes | Stranded_Deep_d3d11.log
+              95 bytes | Stranded_Deep_dxgi.log
+         772,608 bytes | Stranded_Deep_x64.exe
+       1,123,928 bytes | UnityCrashHandler64.exe
+      28,773,464 bytes | UnityPlayer.dll
+               6 bytes | steam_appid.txt
+
+[DIR] MonoBleedingEdge/EmbedRuntime/ (2 files)
+         600,576 bytes | MonoPosixHelper.dll
+       7,680,088 bytes | mono-2.0-bdwgc.dll
+
+[DIR] MonoBleedingEdge/etc/mono/ (2 files)
+         311,984 bytes | browscap.ini
+           3,578 bytes | config
+
+[DIR] MonoBleedingEdge/etc/mono/2.0/ (4 files)
+          60,575 bytes | DefaultWsdlHelpGenerator.aspx
+          29,066 bytes | machine.config
+           2,622 bytes | settings.map
+          11,635 bytes | web.config
+
+[DIR] MonoBleedingEdge/etc/mono/2.0/Browsers/ (1 files)
+           1,605 bytes | Compat.browser
+
+[DIR] MonoBleedingEdge/etc/mono/4.0/ (4 files)
+          60,575 bytes | DefaultWsdlHelpGenerator.aspx
+          33,598 bytes | machine.config
+           2,622 bytes | settings.map
+          18,802 bytes | web.config
+
+[DIR] MonoBleedingEdge/etc/mono/4.0/Browsers/ (1 files)
+           1,605 bytes | Compat.browser
+
+[DIR] MonoBleedingEdge/etc/mono/4.5/ (4 files)
+          60,575 bytes | DefaultWsdlHelpGenerator.aspx
+          34,056 bytes | machine.config
+           2,622 bytes | settings.map
+          18,811 bytes | web.config
+
+[DIR] MonoBleedingEdge/etc/mono/4.5/Browsers/ (1 files)
+           1,605 bytes | Compat.browser
+
+[DIR] MonoBleedingEdge/etc/mono/mconfig/ (1 files)
+          25,817 bytes | config.xml
+
+[DIR] Stranded_Deep_Data/ (29 files)
+           1,158 bytes | RuntimeInitializeOnLoads.json
+           3,399 bytes | ScriptingAssemblies.json
+              29 bytes | app.info
+              66 bytes | boot.config
+       1,557,464 bytes | globalgamemanagers
+         928,516 bytes | globalgamemanagers.assets
+          81,548 bytes | level0
+         763,840 bytes | level1
+          75,924 bytes | level2
+         222,128 bytes | level3
+         741,992 bytes | level4
+     184,519,152 bytes | resources.assets
+   1,373,682,164 bytes | resources.assets.resS
+      33,027,648 bytes | resources.resource
+      12,027,872 bytes | sharedassets0.assets
+      42,516,984 bytes | sharedassets0.assets.resS
+      10,591,552 bytes | sharedassets0.resource
+         303,064 bytes | sharedassets1.assets
+      12,545,080 bytes | sharedassets1.assets.resS
+       4,206,176 bytes | sharedassets1.resource
+         170,092 bytes | sharedassets2.assets
+       1,029,728 bytes | sharedassets2.assets.resS
+      49,505,376 bytes | sharedassets2.resource
+      14,261,120 bytes | sharedassets3.assets
+      51,739,940 bytes | sharedassets3.assets.resS
+       4,438,400 bytes | sharedassets3.resource
+      16,492,880 bytes | sharedassets4.assets
+       2,350,508 bytes | sharedassets4.assets.resS
+       4,091,680 bytes | sharedassets4.resource
+
+[DIR] Stranded_Deep_Data/Data/Bundles/ (2 files)
+           1,218 bytes | Windows
+             637 bytes | Windows.manifest
+
+[DIR] Stranded_Deep_Data/Data/Bundles/missions/ (8 files)
+     259,547,752 bytes | carrier.unity3d
+           6,133 bytes | carrier.unity3d.manifest
+      13,222,794 bytes | mission_eel.unity3d
+           2,828 bytes | mission_eel.unity3d.manifest
+       7,491,260 bytes | mission_shark.unity3d
+           3,136 bytes | mission_shark.unity3d.manifest
+      29,436,523 bytes | mission_squid.unity3d
+           3,833 bytes | mission_squid.unity3d.manifest
+
+[DIR] Stranded_Deep_Data/Data/Bundles/scenes/ (2 files)
+      34,277,541 bytes | introscene.unity3d
+           2,132 bytes | introscene.unity3d.manifest
+
+[DIR] Stranded_Deep_Data/Data/Bundles/watches/ (4 files)
+       5,177,402 bytes | beepi.unity3d
+           5,089 bytes | beepi.unity3d.manifest
+          16,987 bytes | getbit.unity3d
+           1,688 bytes | getbit.unity3d.manifest
+
+[DIR] Stranded_Deep_Data/Data/Default Maps/ (1 files)
+               0 bytes | Beam maps go here.txt
+
+[DIR] Stranded_Deep_Data/Data/Default Maps/MAP_INTERNAL_MISSION_0/ (3 files)
+             681 bytes | MAP_INTERNAL_MISSION_0_EDITOR.map
+         132,098 bytes | MAP_INTERNAL_MISSION_0_HEIGHT.map
+             301 bytes | MAP_INTERNAL_MISSION_0_OBJECT.map
+
+[DIR] Stranded_Deep_Data/Data/Default Maps/MAP_INTERNAL_MISSION_1/ (3 files)
+             681 bytes | MAP_INTERNAL_MISSION_1_EDITOR.map
+         132,098 bytes | MAP_INTERNAL_MISSION_1_HEIGHT.map
+             301 bytes | MAP_INTERNAL_MISSION_1_OBJECT.map
+
+[DIR] Stranded_Deep_Data/Data/Default Maps/MAP_INTERNAL_MISSION_2/ (3 files)
+             681 bytes | MAP_INTERNAL_MISSION_2_EDITOR.map
+         132,098 bytes | MAP_INTERNAL_MISSION_2_HEIGHT.map
+             301 bytes | MAP_INTERNAL_MISSION_2_OBJECT.map
+
+[DIR] Stranded_Deep_Data/Data/Default Maps/MAP_INTERNAL_MISSION_3/ (3 files)
+             681 bytes | MAP_INTERNAL_MISSION_3_EDITOR.map
+         132,098 bytes | MAP_INTERNAL_MISSION_3_HEIGHT.map
+          31,135 bytes | MAP_INTERNAL_MISSION_3_OBJECT.map
+
+[DIR] Stranded_Deep_Data/Data/Licences/ (3 files)
+           1,780 bytes | PrecomputedAtmosphericScattering.txt
+             896 bytes | SMAA.txt
+             722 bytes | Voronoi.txt
+
+[DIR] Stranded_Deep_Data/Managed/ (119 files)
+         642,048 bytes | Assembly-CSharp-firstpass.dll
+       3,432,448 bytes | Assembly-CSharp.dll
+           8,704 bytes | GdkUtilities.dll
+         241,152 bytes | Mono.Security.dll
+         683,008 bytes | Newtonsoft.Json.dll
+         230,912 bytes | Photon3Unity3D.dll
+          12,800 bytes | PhotonBolt.dll
+         101,376 bytes | PhotonRealtime.dll
+       2,007,040 bytes | Rewired_Core.dll
+         929,792 bytes | Rewired_Windows.dll
+           4,096 bytes | Rewired_Windows_Functions.dll
+          32,768 bytes | Sirenix.OdinInspector.Attributes.dll
+           5,120 bytes | Sirenix.OdinInspector.CompatibilityLayer.dll
+          15,360 bytes | Sirenix.Serialization.Config.dll
+         325,632 bytes | Sirenix.Serialization.dll
+         148,992 bytes | Sirenix.Utilities.dll
+         257,024 bytes | System.ComponentModel.Composition.dll
+         124,928 bytes | System.Configuration.dll
+       1,113,088 bytes | System.Core.dll
+          29,696 bytes | System.Data.DataSetExtensions.dll
+       2,118,656 bytes | System.Data.dll
+         489,984 bytes | System.Drawing.dll
+          44,544 bytes | System.EnterpriseServices.dll
+          18,432 bytes | System.IO.Compression.FileSystem.dll
+         114,688 bytes | System.IO.Compression.dll
+         121,344 bytes | System.Net.Http.dll
+         119,296 bytes | System.Numerics.dll
+         934,400 bytes | System.Runtime.Serialization.dll
+         314,880 bytes | System.Security.dll
+         215,040 bytes | System.ServiceModel.Internals.dll
+          35,328 bytes | System.Transactions.dll
+         136,704 bytes | System.Xml.Linq.dll
+       3,160,064 bytes | System.Xml.dll
+       2,637,312 bytes | System.dll
+         144,896 bytes | Unity.Postprocessing.Runtime.dll
+         370,688 bytes | Unity.TextMeshPro.dll
+         115,712 bytes | Unity.Timeline.dll
+          45,568 bytes | UnityEngine.AIModule.dll
+          10,752 bytes | UnityEngine.ARModule.dll
+          12,800 bytes | UnityEngine.AccessibilityModule.dll
+          68,608 bytes | UnityEngine.AndroidJNIModule.dll
+         151,040 bytes | UnityEngine.AnimationModule.dll
+          23,040 bytes | UnityEngine.AssetBundleModule.dll
+          59,392 bytes | UnityEngine.AudioModule.dll
+          15,360 bytes | UnityEngine.ClothModule.dll
+          10,752 bytes | UnityEngine.ClusterInputModule.dll
+          11,776 bytes | UnityEngine.ClusterRendererModule.dll
+       1,252,352 bytes | UnityEngine.CoreModule.dll
+          10,240 bytes | UnityEngine.CrashReportingModule.dll
+          18,432 bytes | UnityEngine.DSPGraphModule.dll
+          14,336 bytes | UnityEngine.DirectorModule.dll
+           9,216 bytes | UnityEngine.GIModule.dll
+          29,184 bytes | UnityEngine.GameCenterModule.dll
+          14,336 bytes | UnityEngine.GridModule.dll
+           9,216 bytes | UnityEngine.HotReloadModule.dll
+         162,304 bytes | UnityEngine.IMGUIModule.dll
+          13,824 bytes | UnityEngine.ImageConversionModule.dll
+          26,112 bytes | UnityEngine.InputLegacyModule.dll
+          12,800 bytes | UnityEngine.InputModule.dll
+          11,264 bytes | UnityEngine.JSONSerializeModule.dll
+          10,752 bytes | UnityEngine.LocalizationModule.dll
+          23,040 bytes | UnityEngine.NVIDIAModule.dll
+         143,872 bytes | UnityEngine.ParticleSystemModule.dll
+          10,240 bytes | UnityEngine.PerformanceReportingModule.dll
+         123,392 bytes | UnityEngine.Physics2DModule.dll
+         102,912 bytes | UnityEngine.PhysicsModule.dll
+           9,216 bytes | UnityEngine.ProfilerModule.dll
+           9,728 bytes | UnityEngine.RuntimeInitializeOnLoadManagerInitializerModule.dll
+          10,240 bytes | UnityEngine.ScreenCaptureModule.dll
+          21,504 bytes | UnityEngine.SharedInternalsModule.dll
+          10,752 bytes | UnityEngine.SpriteMaskModule.dll
+          14,848 bytes | UnityEngine.SpriteShapeModule.dll
+          10,240 bytes | UnityEngine.StreamingModule.dll
+          14,336 bytes | UnityEngine.SubstanceModule.dll
+          24,064 bytes | UnityEngine.SubsystemsModule.dll
+          15,872 bytes | UnityEngine.TLSModule.dll
+          88,064 bytes | UnityEngine.TerrainModule.dll
+          10,240 bytes | UnityEngine.TerrainPhysicsModule.dll
+          40,448 bytes | UnityEngine.TextCoreFontEngineModule.dll
+         183,808 bytes | UnityEngine.TextCoreTextEngineModule.dll
+          28,160 bytes | UnityEngine.TextRenderingModule.dll
+          32,256 bytes | UnityEngine.TilemapModule.dll
+         227,840 bytes | UnityEngine.UI.dll
+       1,186,816 bytes | UnityEngine.UIElementsModule.dll
+          48,128 bytes | UnityEngine.UIElementsNativeModule.dll
+          25,600 bytes | UnityEngine.UIModule.dll
+          78,848 bytes | UnityEngine.UNETModule.dll
+           9,216 bytes | UnityEngine.UaaLAnalyticsModule.dll
+           9,216 bytes | UnityEngine.UmbraModule.dll
+          33,792 bytes | UnityEngine.UnityAnalyticsModule.dll
+          11,264 bytes | UnityEngine.UnityConnectModule.dll
+          11,264 bytes | UnityEngine.UnityCurlModule.dll
+           9,216 bytes | UnityEngine.UnityTestProtocolModule.dll
+          12,288 bytes | UnityEngine.UnityWebRequestAssetBundleModule.dll
+          12,288 bytes | UnityEngine.UnityWebRequestAudioModule.dll
+          46,080 bytes | UnityEngine.UnityWebRequestModule.dll
+          11,264 bytes | UnityEngine.UnityWebRequestTextureModule.dll
+          20,992 bytes | UnityEngine.UnityWebRequestWWWModule.dll
+          43,520 bytes | UnityEngine.VFXModule.dll
+          15,872 bytes | UnityEngine.VRModule.dll
+          13,312 bytes | UnityEngine.VehiclesModule.dll
+          29,696 bytes | UnityEngine.VideoModule.dll
+          24,064 bytes | UnityEngine.VirtualTexturingModule.dll
+          10,240 bytes | UnityEngine.WindModule.dll
+          59,392 bytes | UnityEngine.XRModule.dll
+         100,352 bytes | UnityEngine.dll
+         345,600 bytes | XGamingRuntime.dll
+         262,656 bytes | bolt.dll
+          91,648 bytes | bolt.user.dll
+          62,976 bytes | ch.sycoforge.Decal.dll
+         366,592 bytes | com.rlabrecque.steamworks.net.dll
+       4,630,528 bytes | mscorlib.dll
+          90,112 bytes | netstandard.dll
+          40,448 bytes | udpkit.common.dll
+         102,912 bytes | udpkit.dll
+          15,872 bytes | udpkit.platform.dotnet.dll
+           6,656 bytes | udpkit.platform.null.dll
+          73,216 bytes | udpkit.platform.photon.dll
+         250,368 bytes | websocket-sharp.dll
+
+[DIR] Stranded_Deep_Data/Plugins/ (1 files)
+             239 bytes | Steamworks.NET.txt
+
+[DIR] Stranded_Deep_Data/Plugins/x86_64/ (3 files)
+          12,800 bytes | Rewired_DirectInput.dll
+              14 bytes | local_save.txt
+       1,692,672 bytes | steam_api64.dll
+
+[DIR] Stranded_Deep_Data/Plugins/x86_64/steam_settings/ (2 files)
+              41 bytes | dlc.txt
+               6 bytes | steam_appid.txt
+
+[DIR] Stranded_Deep_Data/Plugins/x86_64/steam_settings/settings/ (4 files)
+               8 bytes | account_name.txt
+               7 bytes | language.txt
+               5 bytes | listen_port.txt
+              17 bytes | user_steam_id.txt
+
+[DIR] Stranded_Deep_Data/Resources/ (2 files)
+       4,843,640 bytes | unity default resources
+         991,480 bytes | unity_builtin_extra
+
+=== SUMMARY: 219 FILES | 2,252,225,124 BYTES (2.10 GB) ===
